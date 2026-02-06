@@ -1,0 +1,708 @@
+* {
+    margin: 0;
+}
+
+.div1 {
+    width: 1069.8974609375px;
+    height: 60px;
+    
+    margin: 0px auto;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.duv1pic {
+    width: 199.4798126220703px;
+    height: 39.2152214050293px;
+
+}
+
+.div1pic2 {
+    display: none;
+    width: 30px;
+    height: 30px;
+}
+
+.div1text {
+    display: flex;
+    gap: 49px;
+    font-weight: bolder;
+    font-size: 15px;
+    color: #696871;
+
+}
+
+.div1but {
+    width: 211px;
+    height: 60px;
+    border-radius: 10px;
+    background-color: #FF7143;
+    color: white;
+    border: none;
+
+}
+
+
+.div2 {
+    width: 1146px;
+    height: 644px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 0px auto;
+    margin-top: 100px;
+
+}
+
+.div2chap {
+    width: 459px;
+    height: 461px;
+
+
+}
+
+
+.div2chap h1 {
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.div2chap p {
+    font-size: 18px;
+    font-weight: 400;
+    margin: 48px 0px;
+
+
+}
+
+
+.div2chapbut {
+    display: flex;
+    gap: 40px;
+}
+
+.div2chapbut button {
+    width: 211px;
+    height: 60px;
+    border-radius: 10px;
+    border: none;
+    background-color: #5454D4;
+    color: white;
+
+}
+
+.div2chapbut img {
+    width: 60px;
+    height: 60px;
+}
+
+
+.div2pic {
+    width: 580px;
+    height: 644px;
+
+
+}
+
+.div3 {
+    width: 1146px;
+    height: 47.654232025146484px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 0px auto;
+    margin-top: 110px;
+}
+
+.div3pic {
+    width: 118.777099609375px;
+    height: 27.121675491333008px;
+    
+
+
+}
+
+.div3pic2 {
+    width: 100.19000244140625px;
+    height: 47.654232025146484px;
+
+}
+
+.div4 {
+    width: 1146px;
+    height: 473px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    margin: 0px auto;
+    margin-top: 160px;
+}
+
+.div4 img {
+    width: 348.5px;
+    height: 473px;
+    
+}
+
+.div4text {
+    width: 556px;
+    height: 229px;
+    
+}
+
+.div4text h2 {
+    font-size: 68px;
+    font-weight: 800;
+}
+
+.div4text p {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 30px auto;
+}
+
+.div4textmore {
+    color: #5454D4;
+    font-weight: 700;
+    font-size: 17px;
+
+}
+
+.div5 {
+    flex-direction: row-reverse;
+}
+
+.div6 {
+    width: 1146px;
+    height: 218px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    margin: 0px auto;
+    margin-top: 138px;
+
+}
+
+.div6box1 {
+    width: 307px;
+    height: 208px;
+    
+    text-align: center;
+}
+
+.div6pic {
+    width: 114px;
+    height: 64px;
+}
+
+.div6box1 h2 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-top: 7px;
+}
+
+.div6box1 p {
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.div7 {
+    width: 1146px;
+    height: 695px;
+
+    margin: 0px auto;
+    margin-top: 150px;
+
+
+}
+
+.div7bolo {
+    width: 1146px;
+    height: 140px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.div7bolotext {
+    width: 523px;
+    height: 140px;
+   
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.div7bolobut {
+    width: 346px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+.div7bolobut button {
+    width: 160px;
+    height: 55px;
+    border: none;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-color: #5454D4;
+    color: white;
+
+}
+
+.div7bolobut p {
+    width: 175px;
+    height: 21px;
+    font-weight: 700;
+    font-size: 16px;
+
+    text-align: center;
+
+
+
+}
+
+
+
+
+
+.div7tah {
+    width: 1146px;
+    height: 473px;
+   
+    margin-top: 82px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    text-align: center
+}
+
+.div7tahbox1 {
+    width: 330px;
+    height: 441px;
+    border-radius: 10px;
+    background-color: #F8F8F8;
+    text-align: center
+}
+
+.div7tahbox2 {
+    width: 376px;
+    height: 473px;
+    border-radius: 10px;
+    background-color: #FF7143;
+   color: white;
+
+}
+.div7tahbox4{
+     width: 305px;
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 17px;
+    
+    background-color: #9F3919;
+}
+
+.div7tahbox1 p {
+    font-weight: 400;
+    font-size: 18px;
+    color: #696871;
+
+}
+.div7tahbox2 p {
+    font-weight: 400;
+    font-size: 18px;
+    color:white;
+
+}
+
+.start {
+    margin-top: 34px;
+}
+
+.free {
+    font-weight: 700px;
+    font-size: 60px;
+    margin-top: 22px;
+    margin-bottom: 28px;
+}
+
+.web {
+    margin-bottom: 40px;
+}
+
+.div7tahbox3{
+    width: 285px;
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 17px;
+    color: #5454D4;
+}
+.maket{
+ margin-left: 20px;
+ color: #E4E4E4;
+ margin-top: 50px;
+}
+
+@media(max-width: 511px) {
+
+
+    * {
+        margin: 0;
+    }
+
+    .none {
+        display: none;
+    }
+
+    .div1 {
+        width: 370px;
+        height: 50px;
+    }
+
+    .div1pic {
+        width: 160px;
+        height: 39px;
+    }
+
+    .div1pic2 {
+        display: block;
+        width: 24px;
+        height: 24px;
+    }
+
+    .div2 {
+
+        width: 370px;
+        height: 950px;
+        flex-direction: column;
+        align-items: center;
+
+
+    }
+
+    .div2chap {
+        width: 350px;
+        height: 400px;
+    }
+
+    .div2chap h1 {
+        font-size: 60px;
+        font-weight: bold;
+    }
+
+    .div2chap p {
+        font-size: 18px;
+        font-weight: 400;
+        margin: 35px 0px;
+
+
+    }
+
+    .div2chapbut {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .div2chapbut button {
+        width: 211px;
+        height: 60px;
+        border-radius: 10px;
+        border: none;
+        background-color: #5454D4;
+        color: white;
+
+    }
+
+    .div2chapbut img {
+        width: 60px;
+        height: 60px;
+    }
+
+
+    .div2pic {
+        width: 370px;
+        height: 500px;
+    }
+
+    .div3 {
+        width: 370px;
+        height: 100px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    
+        margin: 0px auto;
+        margin-top: 110px;
+    }
+
+    .div3pic {
+        width: 118.777099609375px;
+        height: 27.121675491333008px;
+        background-color: #FF7143;
+
+
+    }
+
+    .div3pic2 {
+        width: 100.19000244140625px;
+        height: 35px;
+
+    }
+
+    .div4 {
+        width: 370px;
+        height: 880px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        
+        margin: 0px auto;
+        margin-top: 160px;
+    }
+
+    .div4 img {
+        width: 370px;
+        height: 550px;
+    
+    }
+
+    .div4text {
+        width: 370px;
+        height: 280px;
+        
+    }
+
+    .div4text h2 {
+        font-size: 50px;
+        font-weight: 800;
+    }
+
+    .div4text p {
+        font-size: 18px;
+        font-weight: 500;
+        margin: 30px auto;
+    }
+
+    .div5 {
+        flex-direction: column-reverse;
+    }
+
+    .div6 {
+        width: 370px;
+        height: 674px;
+        justify-content: center;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        
+        margin: 0px auto;
+        margin-top: 138px;
+    }
+
+    .div6box1 {
+        width: 307px;
+        height: 208px;
+        text-align: center;
+
+    }
+
+    .div6pic {
+        width: 114px;
+        height: 64px;
+    }
+
+    .div6box1 h2 {
+        font-size: 40px;
+        font-weight: 800;
+        margin-top: 7px;
+    }
+
+    .div6box1 p {
+        font-size: 18px;
+        font-weight: 500;
+        margin-top: 20px;
+    }
+
+    .div7 {
+        width: 370px;
+        height: 1830px;
+     
+        margin: 0px auto;
+        margin-top: 150px;
+    }
+
+    .div7bolo {
+        width: 370px;
+        height: 220px;
+       
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .div7bolotext {
+        width: 370px;
+        height: 140px;
+        text-align: center;
+        font-size: 30px;
+        font-weight: 700;
+       
+
+    }
+
+    .div7bolobut {
+        width: 370px;
+        height: 65px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       
+        gap: 20px;
+
+    }
+
+    .div7bolobut button {
+        width: 160px;
+        height: 55px;
+        border: none;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        background-color: #5454D4;
+        color: white;
+
+    }
+
+    .div7bolobut p {
+        width: 100px;
+        height: 21px;
+        font-weight: 700;
+        font-size: 16px;
+
+
+
+    }
+
+
+
+
+    .div7tah {
+        width: 370px;
+        height: 1500px;
+       
+        margin-top: 82px;
+        flex-direction: column;
+    }
+
+    .div7tahbox1 {
+        width: 300px;
+        height: 441px;
+        border-radius: 10px;
+        background-color: #F8F8F8;
+        text-align: center
+    }
+
+    .div7tahbox2 {
+        width: 376px;
+        height: 473px;
+        border-radius: 10px;
+        background-color: #FF7143;
+
+
+    }
+
+    .div7tahbox1 p {
+        font-weight: 400;
+        font-size: 18px;
+        color: #696871;
+
+    }
+
+    .start {
+        margin-top: 34px;
+    }
+
+    .free {
+        font-weight: 700px;
+        font-size: 60px;
+        margin-top: 22px;
+        margin-bottom: 28px;
+    }
+
+    .web {
+        margin-bottom: 40px;
+    }
+
+    .div7tahbox3{
+        width: 285px;
+        height: 60px;
+        border: none;
+        border-radius: 10px;
+        background-color: #FFFFFF;
+        font-family: DM Sans;
+        font-weight: 700;
+        font-size: 17px;
+        color: #5454D4;
+    }
+ 
+
+    .div7tahbox2 {
+    width: 360px;
+    height: 473px;
+    border-radius: 10px;
+    background-color: #FF7143;
+   color: white;
+
+}
+.div7tahbox4{
+     width: 305px;
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 17px;
+    
+    background-color: #9F3919;
+}
+.maket{
+ margin-left: 20px;
+ color: #E4E4E4;
+}
+
+
+
+
+
+
+
+
+}
